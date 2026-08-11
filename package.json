@@ -1,0 +1,12 @@
+{
+  "name": "bridge-kit",
+  "version": "0.1.0",
+  "description": "A task resolution console for Star Trek Adventures 2e. Runs entirely in the browser.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node test/verify.mjs",
+    "serve": "python3 -m http.server 8080"
+  },
+  "license": "MIT"
+}

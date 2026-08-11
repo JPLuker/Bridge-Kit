@@ -1,0 +1,41 @@
+{
+  "id": "sta2e",
+  "name": "Star Trek Adventures",
+  "edition": "2nd Edition",
+  "publisher": "Modiphius",
+  "verified": true,
+  "verifiedNote": "Every value below was read from the rules text, not recalled. See ROADMAP.md for what 'verified' means here.",
+
+  "labels": {
+    "statA": "Attribute",
+    "statB": "Department",
+    "focus": "Focus",
+    "focusHint": "rolls at or under Department score twice",
+    "playerPool": "Momentum",
+    "gmPool": "Threat",
+    "heroResource": "Determination",
+    "complication": "Complication",
+    "task": "Task"
+  },
+
+  "ranges": {
+    "statA": [1, 12],
+    "statB": [0, 5],
+    "difficulty": [0, 5]
+  },
+
+  "constants": {
+    "baseDice": 2,
+    "maxDice": 5,
+    "bonusDieCosts": [1, 2, 3],
+    "criticalOn": 1,
+    "criticalSuccesses": 2,
+    "focusSuccesses": 2,
+    "baseComplicationRange": 1,
+    "maxComplicationRange": 5,
+    "playerPoolCap": 6,
+    "playerPoolPersistsBetweenScenes": false,
+    "gmPoolPersistsBetweenScenes": true,
+    "gmPoolCap": null
+  }
+}

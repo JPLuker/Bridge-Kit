@@ -1,0 +1,1722 @@
+[
+ {
+  "config": {
+   "attribute": 9,
+   "department": 3,
+   "difficulty": 2
+  },
+  "faces": [
+   1,
+   20
+  ],
+  "expect": {
+   "targetNumber": 12,
+   "successes": 2,
+   "complications": 1,
+   "momentum": 0,
+   "outcome": "success at cost",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 9,
+   "department": 3,
+   "difficulty": 2
+  },
+  "faces": [
+   4,
+   5
+  ],
+  "expect": {
+   "targetNumber": 12,
+   "successes": 2,
+   "complications": 0,
+   "momentum": 0,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 9,
+   "department": 3,
+   "difficulty": 2
+  },
+  "faces": [
+   2,
+   20
+  ],
+  "expect": {
+   "targetNumber": 12,
+   "successes": 1,
+   "complications": 1,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 9,
+   "department": 3,
+   "difficulty": 2
+  },
+  "faces": [
+   20,
+   19
+  ],
+  "expect": {
+   "targetNumber": 12,
+   "successes": 0,
+   "complications": 1,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 9,
+   "department": 3,
+   "difficulty": 2
+  },
+  "faces": [
+   10,
+   11
+  ],
+  "expect": {
+   "targetNumber": 12,
+   "successes": 2,
+   "complications": 0,
+   "momentum": 0,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 9,
+   "department": 3,
+   "difficulty": 2
+  },
+  "faces": [
+   1,
+   1
+  ],
+  "expect": {
+   "targetNumber": 12,
+   "successes": 4,
+   "complications": 0,
+   "momentum": 2,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 9,
+   "department": 3,
+   "difficulty": 2
+  },
+  "faces": [
+   13,
+   7
+  ],
+  "expect": {
+   "targetNumber": 12,
+   "successes": 1,
+   "complications": 0,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 9,
+   "department": 3,
+   "difficulty": 2
+  },
+  "faces": [
+   18,
+   17
+  ],
+  "expect": {
+   "targetNumber": 12,
+   "successes": 0,
+   "complications": 0,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 9,
+   "department": 3,
+   "difficulty": 2
+  },
+  "faces": [
+   16,
+   3
+  ],
+  "expect": {
+   "targetNumber": 12,
+   "successes": 1,
+   "complications": 0,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 9,
+   "department": 3,
+   "difficulty": 2
+  },
+  "faces": [
+   20,
+   20
+  ],
+  "expect": {
+   "targetNumber": 12,
+   "successes": 0,
+   "complications": 2,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 9,
+   "department": 4,
+   "difficulty": 2,
+   "focus": true
+  },
+  "faces": [
+   1,
+   20
+  ],
+  "expect": {
+   "targetNumber": 13,
+   "successes": 2,
+   "complications": 1,
+   "momentum": 0,
+   "outcome": "success at cost",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 9,
+   "department": 4,
+   "difficulty": 2,
+   "focus": true
+  },
+  "faces": [
+   4,
+   5
+  ],
+  "expect": {
+   "targetNumber": 13,
+   "successes": 3,
+   "complications": 0,
+   "momentum": 1,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 9,
+   "department": 4,
+   "difficulty": 2,
+   "focus": true
+  },
+  "faces": [
+   2,
+   20
+  ],
+  "expect": {
+   "targetNumber": 13,
+   "successes": 2,
+   "complications": 1,
+   "momentum": 0,
+   "outcome": "success at cost",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 9,
+   "department": 4,
+   "difficulty": 2,
+   "focus": true
+  },
+  "faces": [
+   20,
+   19
+  ],
+  "expect": {
+   "targetNumber": 13,
+   "successes": 0,
+   "complications": 1,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 9,
+   "department": 4,
+   "difficulty": 2,
+   "focus": true
+  },
+  "faces": [
+   10,
+   11
+  ],
+  "expect": {
+   "targetNumber": 13,
+   "successes": 2,
+   "complications": 0,
+   "momentum": 0,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 9,
+   "department": 4,
+   "difficulty": 2,
+   "focus": true
+  },
+  "faces": [
+   1,
+   1
+  ],
+  "expect": {
+   "targetNumber": 13,
+   "successes": 4,
+   "complications": 0,
+   "momentum": 2,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 9,
+   "department": 4,
+   "difficulty": 2,
+   "focus": true
+  },
+  "faces": [
+   13,
+   7
+  ],
+  "expect": {
+   "targetNumber": 13,
+   "successes": 2,
+   "complications": 0,
+   "momentum": 0,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 9,
+   "department": 4,
+   "difficulty": 2,
+   "focus": true
+  },
+  "faces": [
+   18,
+   17
+  ],
+  "expect": {
+   "targetNumber": 13,
+   "successes": 0,
+   "complications": 0,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 9,
+   "department": 4,
+   "difficulty": 2,
+   "focus": true
+  },
+  "faces": [
+   16,
+   3
+  ],
+  "expect": {
+   "targetNumber": 13,
+   "successes": 2,
+   "complications": 0,
+   "momentum": 0,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 9,
+   "department": 4,
+   "difficulty": 2,
+   "focus": true
+  },
+  "faces": [
+   20,
+   20
+  ],
+  "expect": {
+   "targetNumber": 13,
+   "successes": 0,
+   "complications": 2,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 12,
+   "department": 5,
+   "difficulty": 3,
+   "focus": true,
+   "bonus_dice": 1
+  },
+  "faces": [
+   1,
+   20,
+   1
+  ],
+  "expect": {
+   "targetNumber": 17,
+   "successes": 4,
+   "complications": 1,
+   "momentum": 1,
+   "outcome": "success at cost",
+   "cost": 1,
+   "poolSize": 3
+  }
+ },
+ {
+  "config": {
+   "attribute": 12,
+   "department": 5,
+   "difficulty": 3,
+   "focus": true,
+   "bonus_dice": 1
+  },
+  "faces": [
+   4,
+   5,
+   4
+  ],
+  "expect": {
+   "targetNumber": 17,
+   "successes": 6,
+   "complications": 0,
+   "momentum": 3,
+   "outcome": "success",
+   "cost": 1,
+   "poolSize": 3
+  }
+ },
+ {
+  "config": {
+   "attribute": 12,
+   "department": 5,
+   "difficulty": 3,
+   "focus": true,
+   "bonus_dice": 1
+  },
+  "faces": [
+   2,
+   20,
+   2
+  ],
+  "expect": {
+   "targetNumber": 17,
+   "successes": 4,
+   "complications": 1,
+   "momentum": 1,
+   "outcome": "success at cost",
+   "cost": 1,
+   "poolSize": 3
+  }
+ },
+ {
+  "config": {
+   "attribute": 12,
+   "department": 5,
+   "difficulty": 3,
+   "focus": true,
+   "bonus_dice": 1
+  },
+  "faces": [
+   20,
+   19,
+   20
+  ],
+  "expect": {
+   "targetNumber": 17,
+   "successes": 0,
+   "complications": 2,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 1,
+   "poolSize": 3
+  }
+ },
+ {
+  "config": {
+   "attribute": 12,
+   "department": 5,
+   "difficulty": 3,
+   "focus": true,
+   "bonus_dice": 1
+  },
+  "faces": [
+   10,
+   11,
+   10
+  ],
+  "expect": {
+   "targetNumber": 17,
+   "successes": 3,
+   "complications": 0,
+   "momentum": 0,
+   "outcome": "success",
+   "cost": 1,
+   "poolSize": 3
+  }
+ },
+ {
+  "config": {
+   "attribute": 12,
+   "department": 5,
+   "difficulty": 3,
+   "focus": true,
+   "bonus_dice": 1
+  },
+  "faces": [
+   1,
+   1,
+   1
+  ],
+  "expect": {
+   "targetNumber": 17,
+   "successes": 6,
+   "complications": 0,
+   "momentum": 3,
+   "outcome": "success",
+   "cost": 1,
+   "poolSize": 3
+  }
+ },
+ {
+  "config": {
+   "attribute": 12,
+   "department": 5,
+   "difficulty": 3,
+   "focus": true,
+   "bonus_dice": 1
+  },
+  "faces": [
+   13,
+   7,
+   13
+  ],
+  "expect": {
+   "targetNumber": 17,
+   "successes": 3,
+   "complications": 0,
+   "momentum": 0,
+   "outcome": "success",
+   "cost": 1,
+   "poolSize": 3
+  }
+ },
+ {
+  "config": {
+   "attribute": 12,
+   "department": 5,
+   "difficulty": 3,
+   "focus": true,
+   "bonus_dice": 1
+  },
+  "faces": [
+   18,
+   17,
+   18
+  ],
+  "expect": {
+   "targetNumber": 17,
+   "successes": 1,
+   "complications": 0,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 1,
+   "poolSize": 3
+  }
+ },
+ {
+  "config": {
+   "attribute": 12,
+   "department": 5,
+   "difficulty": 3,
+   "focus": true,
+   "bonus_dice": 1
+  },
+  "faces": [
+   16,
+   3,
+   16
+  ],
+  "expect": {
+   "targetNumber": 17,
+   "successes": 4,
+   "complications": 0,
+   "momentum": 1,
+   "outcome": "success",
+   "cost": 1,
+   "poolSize": 3
+  }
+ },
+ {
+  "config": {
+   "attribute": 12,
+   "department": 5,
+   "difficulty": 3,
+   "focus": true,
+   "bonus_dice": 1
+  },
+  "faces": [
+   20,
+   20,
+   20
+  ],
+  "expect": {
+   "targetNumber": 17,
+   "successes": 0,
+   "complications": 3,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 1,
+   "poolSize": 3
+  }
+ },
+ {
+  "config": {
+   "attribute": 7,
+   "department": 2,
+   "difficulty": 1,
+   "complication_range": 3
+  },
+  "faces": [
+   1,
+   20
+  ],
+  "expect": {
+   "targetNumber": 9,
+   "successes": 2,
+   "complications": 1,
+   "momentum": 1,
+   "outcome": "success at cost",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 7,
+   "department": 2,
+   "difficulty": 1,
+   "complication_range": 3
+  },
+  "faces": [
+   4,
+   5
+  ],
+  "expect": {
+   "targetNumber": 9,
+   "successes": 2,
+   "complications": 0,
+   "momentum": 1,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 7,
+   "department": 2,
+   "difficulty": 1,
+   "complication_range": 3
+  },
+  "faces": [
+   2,
+   20
+  ],
+  "expect": {
+   "targetNumber": 9,
+   "successes": 1,
+   "complications": 1,
+   "momentum": 0,
+   "outcome": "success at cost",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 7,
+   "department": 2,
+   "difficulty": 1,
+   "complication_range": 3
+  },
+  "faces": [
+   20,
+   19
+  ],
+  "expect": {
+   "targetNumber": 9,
+   "successes": 0,
+   "complications": 2,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 7,
+   "department": 2,
+   "difficulty": 1,
+   "complication_range": 3
+  },
+  "faces": [
+   10,
+   11
+  ],
+  "expect": {
+   "targetNumber": 9,
+   "successes": 0,
+   "complications": 0,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 7,
+   "department": 2,
+   "difficulty": 1,
+   "complication_range": 3
+  },
+  "faces": [
+   1,
+   1
+  ],
+  "expect": {
+   "targetNumber": 9,
+   "successes": 4,
+   "complications": 0,
+   "momentum": 3,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 7,
+   "department": 2,
+   "difficulty": 1,
+   "complication_range": 3
+  },
+  "faces": [
+   13,
+   7
+  ],
+  "expect": {
+   "targetNumber": 9,
+   "successes": 1,
+   "complications": 0,
+   "momentum": 0,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 7,
+   "department": 2,
+   "difficulty": 1,
+   "complication_range": 3
+  },
+  "faces": [
+   18,
+   17
+  ],
+  "expect": {
+   "targetNumber": 9,
+   "successes": 0,
+   "complications": 1,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 7,
+   "department": 2,
+   "difficulty": 1,
+   "complication_range": 3
+  },
+  "faces": [
+   16,
+   3
+  ],
+  "expect": {
+   "targetNumber": 9,
+   "successes": 1,
+   "complications": 0,
+   "momentum": 0,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 7,
+   "department": 2,
+   "difficulty": 1,
+   "complication_range": 3
+  },
+  "faces": [
+   20,
+   20
+  ],
+  "expect": {
+   "targetNumber": 9,
+   "successes": 0,
+   "complications": 2,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 6,
+   "department": 1,
+   "difficulty": 0
+  },
+  "faces": [
+   1,
+   20
+  ],
+  "expect": {
+   "targetNumber": 7,
+   "successes": 2,
+   "complications": 1,
+   "momentum": 2,
+   "outcome": "success at cost",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 6,
+   "department": 1,
+   "difficulty": 0
+  },
+  "faces": [
+   4,
+   5
+  ],
+  "expect": {
+   "targetNumber": 7,
+   "successes": 2,
+   "complications": 0,
+   "momentum": 2,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 6,
+   "department": 1,
+   "difficulty": 0
+  },
+  "faces": [
+   2,
+   20
+  ],
+  "expect": {
+   "targetNumber": 7,
+   "successes": 1,
+   "complications": 1,
+   "momentum": 1,
+   "outcome": "success at cost",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 6,
+   "department": 1,
+   "difficulty": 0
+  },
+  "faces": [
+   20,
+   19
+  ],
+  "expect": {
+   "targetNumber": 7,
+   "successes": 0,
+   "complications": 1,
+   "momentum": 0,
+   "outcome": "success at cost",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 6,
+   "department": 1,
+   "difficulty": 0
+  },
+  "faces": [
+   10,
+   11
+  ],
+  "expect": {
+   "targetNumber": 7,
+   "successes": 0,
+   "complications": 0,
+   "momentum": 0,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 6,
+   "department": 1,
+   "difficulty": 0
+  },
+  "faces": [
+   1,
+   1
+  ],
+  "expect": {
+   "targetNumber": 7,
+   "successes": 4,
+   "complications": 0,
+   "momentum": 4,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 6,
+   "department": 1,
+   "difficulty": 0
+  },
+  "faces": [
+   13,
+   7
+  ],
+  "expect": {
+   "targetNumber": 7,
+   "successes": 1,
+   "complications": 0,
+   "momentum": 1,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 6,
+   "department": 1,
+   "difficulty": 0
+  },
+  "faces": [
+   18,
+   17
+  ],
+  "expect": {
+   "targetNumber": 7,
+   "successes": 0,
+   "complications": 0,
+   "momentum": 0,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 6,
+   "department": 1,
+   "difficulty": 0
+  },
+  "faces": [
+   16,
+   3
+  ],
+  "expect": {
+   "targetNumber": 7,
+   "successes": 1,
+   "complications": 0,
+   "momentum": 1,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 6,
+   "department": 1,
+   "difficulty": 0
+  },
+  "faces": [
+   20,
+   20
+  ],
+  "expect": {
+   "targetNumber": 7,
+   "successes": 0,
+   "complications": 2,
+   "momentum": 0,
+   "outcome": "success at cost",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 20,
+   "department": 5,
+   "difficulty": 1
+  },
+  "faces": [
+   1,
+   20
+  ],
+  "expect": {
+   "targetNumber": 25,
+   "successes": 3,
+   "complications": 1,
+   "momentum": 2,
+   "outcome": "success at cost",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 20,
+   "department": 5,
+   "difficulty": 1
+  },
+  "faces": [
+   4,
+   5
+  ],
+  "expect": {
+   "targetNumber": 25,
+   "successes": 2,
+   "complications": 0,
+   "momentum": 1,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 20,
+   "department": 5,
+   "difficulty": 1
+  },
+  "faces": [
+   2,
+   20
+  ],
+  "expect": {
+   "targetNumber": 25,
+   "successes": 2,
+   "complications": 1,
+   "momentum": 1,
+   "outcome": "success at cost",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 20,
+   "department": 5,
+   "difficulty": 1
+  },
+  "faces": [
+   20,
+   19
+  ],
+  "expect": {
+   "targetNumber": 25,
+   "successes": 2,
+   "complications": 1,
+   "momentum": 1,
+   "outcome": "success at cost",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 20,
+   "department": 5,
+   "difficulty": 1
+  },
+  "faces": [
+   10,
+   11
+  ],
+  "expect": {
+   "targetNumber": 25,
+   "successes": 2,
+   "complications": 0,
+   "momentum": 1,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 20,
+   "department": 5,
+   "difficulty": 1
+  },
+  "faces": [
+   1,
+   1
+  ],
+  "expect": {
+   "targetNumber": 25,
+   "successes": 4,
+   "complications": 0,
+   "momentum": 3,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 20,
+   "department": 5,
+   "difficulty": 1
+  },
+  "faces": [
+   13,
+   7
+  ],
+  "expect": {
+   "targetNumber": 25,
+   "successes": 2,
+   "complications": 0,
+   "momentum": 1,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 20,
+   "department": 5,
+   "difficulty": 1
+  },
+  "faces": [
+   18,
+   17
+  ],
+  "expect": {
+   "targetNumber": 25,
+   "successes": 2,
+   "complications": 0,
+   "momentum": 1,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 20,
+   "department": 5,
+   "difficulty": 1
+  },
+  "faces": [
+   16,
+   3
+  ],
+  "expect": {
+   "targetNumber": 25,
+   "successes": 2,
+   "complications": 0,
+   "momentum": 1,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 20,
+   "department": 5,
+   "difficulty": 1
+  },
+  "faces": [
+   20,
+   20
+  ],
+  "expect": {
+   "targetNumber": 25,
+   "successes": 2,
+   "complications": 2,
+   "momentum": 1,
+   "outcome": "success at cost",
+   "cost": 0,
+   "poolSize": 2
+  }
+ },
+ {
+  "config": {
+   "attribute": 10,
+   "department": 2,
+   "difficulty": 4,
+   "bonus_dice": 3
+  },
+  "faces": [
+   1,
+   20,
+   1,
+   20,
+   1
+  ],
+  "expect": {
+   "targetNumber": 12,
+   "successes": 6,
+   "complications": 2,
+   "momentum": 2,
+   "outcome": "success at cost",
+   "cost": 6,
+   "poolSize": 5
+  }
+ },
+ {
+  "config": {
+   "attribute": 10,
+   "department": 2,
+   "difficulty": 4,
+   "bonus_dice": 3
+  },
+  "faces": [
+   4,
+   5,
+   4,
+   5,
+   4
+  ],
+  "expect": {
+   "targetNumber": 12,
+   "successes": 5,
+   "complications": 0,
+   "momentum": 1,
+   "outcome": "success",
+   "cost": 6,
+   "poolSize": 5
+  }
+ },
+ {
+  "config": {
+   "attribute": 10,
+   "department": 2,
+   "difficulty": 4,
+   "bonus_dice": 3
+  },
+  "faces": [
+   2,
+   20,
+   2,
+   20,
+   2
+  ],
+  "expect": {
+   "targetNumber": 12,
+   "successes": 3,
+   "complications": 2,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 6,
+   "poolSize": 5
+  }
+ },
+ {
+  "config": {
+   "attribute": 10,
+   "department": 2,
+   "difficulty": 4,
+   "bonus_dice": 3
+  },
+  "faces": [
+   20,
+   19,
+   20,
+   19,
+   20
+  ],
+  "expect": {
+   "targetNumber": 12,
+   "successes": 0,
+   "complications": 3,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 6,
+   "poolSize": 5
+  }
+ },
+ {
+  "config": {
+   "attribute": 10,
+   "department": 2,
+   "difficulty": 4,
+   "bonus_dice": 3
+  },
+  "faces": [
+   10,
+   11,
+   10,
+   11,
+   10
+  ],
+  "expect": {
+   "targetNumber": 12,
+   "successes": 5,
+   "complications": 0,
+   "momentum": 1,
+   "outcome": "success",
+   "cost": 6,
+   "poolSize": 5
+  }
+ },
+ {
+  "config": {
+   "attribute": 10,
+   "department": 2,
+   "difficulty": 4,
+   "bonus_dice": 3
+  },
+  "faces": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "expect": {
+   "targetNumber": 12,
+   "successes": 10,
+   "complications": 0,
+   "momentum": 6,
+   "outcome": "success",
+   "cost": 6,
+   "poolSize": 5
+  }
+ },
+ {
+  "config": {
+   "attribute": 10,
+   "department": 2,
+   "difficulty": 4,
+   "bonus_dice": 3
+  },
+  "faces": [
+   13,
+   7,
+   13,
+   7,
+   13
+  ],
+  "expect": {
+   "targetNumber": 12,
+   "successes": 2,
+   "complications": 0,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 6,
+   "poolSize": 5
+  }
+ },
+ {
+  "config": {
+   "attribute": 10,
+   "department": 2,
+   "difficulty": 4,
+   "bonus_dice": 3
+  },
+  "faces": [
+   18,
+   17,
+   18,
+   17,
+   18
+  ],
+  "expect": {
+   "targetNumber": 12,
+   "successes": 0,
+   "complications": 0,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 6,
+   "poolSize": 5
+  }
+ },
+ {
+  "config": {
+   "attribute": 10,
+   "department": 2,
+   "difficulty": 4,
+   "bonus_dice": 3
+  },
+  "faces": [
+   16,
+   3,
+   16,
+   3,
+   16
+  ],
+  "expect": {
+   "targetNumber": 12,
+   "successes": 2,
+   "complications": 0,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 6,
+   "poolSize": 5
+  }
+ },
+ {
+  "config": {
+   "attribute": 10,
+   "department": 2,
+   "difficulty": 4,
+   "bonus_dice": 3
+  },
+  "faces": [
+   20,
+   20,
+   20,
+   20,
+   20
+  ],
+  "expect": {
+   "targetNumber": 12,
+   "successes": 0,
+   "complications": 5,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 6,
+   "poolSize": 5
+  }
+ },
+ {
+  "config": {
+   "attribute": 8,
+   "department": 3,
+   "difficulty": 2,
+   "granted_dice": 1,
+   "complication_range": 5
+  },
+  "faces": [
+   1,
+   20,
+   1
+  ],
+  "expect": {
+   "targetNumber": 11,
+   "successes": 4,
+   "complications": 1,
+   "momentum": 2,
+   "outcome": "success at cost",
+   "cost": 0,
+   "poolSize": 3
+  }
+ },
+ {
+  "config": {
+   "attribute": 8,
+   "department": 3,
+   "difficulty": 2,
+   "granted_dice": 1,
+   "complication_range": 5
+  },
+  "faces": [
+   4,
+   5,
+   4
+  ],
+  "expect": {
+   "targetNumber": 11,
+   "successes": 3,
+   "complications": 0,
+   "momentum": 1,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 3
+  }
+ },
+ {
+  "config": {
+   "attribute": 8,
+   "department": 3,
+   "difficulty": 2,
+   "granted_dice": 1,
+   "complication_range": 5
+  },
+  "faces": [
+   2,
+   20,
+   2
+  ],
+  "expect": {
+   "targetNumber": 11,
+   "successes": 2,
+   "complications": 1,
+   "momentum": 0,
+   "outcome": "success at cost",
+   "cost": 0,
+   "poolSize": 3
+  }
+ },
+ {
+  "config": {
+   "attribute": 8,
+   "department": 3,
+   "difficulty": 2,
+   "granted_dice": 1,
+   "complication_range": 5
+  },
+  "faces": [
+   20,
+   19,
+   20
+  ],
+  "expect": {
+   "targetNumber": 11,
+   "successes": 0,
+   "complications": 3,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 0,
+   "poolSize": 3
+  }
+ },
+ {
+  "config": {
+   "attribute": 8,
+   "department": 3,
+   "difficulty": 2,
+   "granted_dice": 1,
+   "complication_range": 5
+  },
+  "faces": [
+   10,
+   11,
+   10
+  ],
+  "expect": {
+   "targetNumber": 11,
+   "successes": 3,
+   "complications": 0,
+   "momentum": 1,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 3
+  }
+ },
+ {
+  "config": {
+   "attribute": 8,
+   "department": 3,
+   "difficulty": 2,
+   "granted_dice": 1,
+   "complication_range": 5
+  },
+  "faces": [
+   1,
+   1,
+   1
+  ],
+  "expect": {
+   "targetNumber": 11,
+   "successes": 6,
+   "complications": 0,
+   "momentum": 4,
+   "outcome": "success",
+   "cost": 0,
+   "poolSize": 3
+  }
+ },
+ {
+  "config": {
+   "attribute": 8,
+   "department": 3,
+   "difficulty": 2,
+   "granted_dice": 1,
+   "complication_range": 5
+  },
+  "faces": [
+   13,
+   7,
+   13
+  ],
+  "expect": {
+   "targetNumber": 11,
+   "successes": 1,
+   "complications": 0,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 0,
+   "poolSize": 3
+  }
+ },
+ {
+  "config": {
+   "attribute": 8,
+   "department": 3,
+   "difficulty": 2,
+   "granted_dice": 1,
+   "complication_range": 5
+  },
+  "faces": [
+   18,
+   17,
+   18
+  ],
+  "expect": {
+   "targetNumber": 11,
+   "successes": 0,
+   "complications": 3,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 0,
+   "poolSize": 3
+  }
+ },
+ {
+  "config": {
+   "attribute": 8,
+   "department": 3,
+   "difficulty": 2,
+   "granted_dice": 1,
+   "complication_range": 5
+  },
+  "faces": [
+   16,
+   3,
+   16
+  ],
+  "expect": {
+   "targetNumber": 11,
+   "successes": 1,
+   "complications": 2,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 0,
+   "poolSize": 3
+  }
+ },
+ {
+  "config": {
+   "attribute": 8,
+   "department": 3,
+   "difficulty": 2,
+   "granted_dice": 1,
+   "complication_range": 5
+  },
+  "faces": [
+   20,
+   20,
+   20
+  ],
+  "expect": {
+   "targetNumber": 11,
+   "successes": 0,
+   "complications": 3,
+   "momentum": 0,
+   "outcome": "failure",
+   "cost": 0,
+   "poolSize": 3
+  }
+ }
+]

@@ -1,0 +1,21 @@
+# ---------------------------------------------------------------
+# Publisher content must never be committed. This project ships as
+# an empty program; each user supplies their own legally obtained
+# book, and the extracted data stays on their machine.
+# ---------------------------------------------------------------
+*.pdf
+content/
+extracted/
+*.content.json
+*.book.json
+tools/out/
+
+# ---------------------------------------------------------------
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/

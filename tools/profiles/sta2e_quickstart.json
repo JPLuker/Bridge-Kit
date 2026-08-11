@@ -1,0 +1,39 @@
+{
+  "name": "Star Trek Adventures 2e — Modiphius InDesign layout",
+  "notes": "Font roles are inferred from the PDF, not assumed. Re-run profile_fonts.py against any new book and update this file if the display face differs.",
+
+  "page": {
+    "width": 612,
+    "height": 792,
+    "columns": 2,
+    "column_split_x": 306,
+    "margins": { "top": 45, "bottom": 55 }
+  },
+
+  "roles": {
+    "heading": {
+      "match": { "font_contains": ["StrangeSansExt"] },
+      "levels": [
+        { "level": 1, "min_size": 14.0 },
+        { "level": 2, "min_size": 11.0 },
+        { "level": 3, "min_size": 9.5 },
+        { "level": 4, "min_size": 7.5 },
+        { "level": 5, "min_size": 0.0 }
+      ]
+    },
+    "body": {
+      "match": { "font_contains": ["NeueHaasUnicaW1G-Regular"], "size_range": [8.6, 9.4] }
+    },
+    "emphasis": {
+      "match": { "font_contains": ["NeueHaasUnicaW1G-Bold", "NeueHaasUnicaW1G-Italic"], "size_range": [8.6, 9.4] }
+    },
+    "sidebar": {
+      "match": { "font_contains": ["NeueHaasUnicaW1G"], "size_range": [5.5, 8.5] },
+      "comment": "Boxouts and captions run smaller than body. Segregated so they do not interleave into main prose."
+    },
+    "decorative": {
+      "match": { "font_contains": ["FinalFrontier", "Wingdings", "STABullet"] },
+      "comment": "Drop caps, delta glyphs, bullet dingbats. Discarded."
+    }
+  }
+}

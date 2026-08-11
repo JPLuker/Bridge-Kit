@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bridge Kit — a task console for Star Trek Adventures 2e</title>
+<meta name="description" content="A task resolution console for Star Trek Adventures 2nd Edition. Runs entirely in your browser.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wordmark">
+    <h1>Bridge&nbsp;Kit</h1>
+    <p class="tagline">Star Trek Adventures 2e</p>
+  </div>
+
+  <div class="pools" aria-label="Shared pools">
+    <div class="pool" data-pool="momentum">
+      <span class="pool-label" id="lbl-player-pool">Momentum</span>
+      <div class="pips" id="momentum-pips" role="img" aria-live="polite"></div>
+      <div class="pool-controls">
+        <button type="button" class="step" data-adjust="momentum" data-delta="-1" aria-label="Spend one Momentum">−</button>
+        <button type="button" class="step" data-adjust="momentum" data-delta="1" aria-label="Bank one Momentum">+</button>
+      </div>
+    </div>
+
+    <div class="pool" data-pool="threat">
+      <span class="pool-label" id="lbl-gm-pool">Threat</span>
+      <output class="threat-count" id="threat-count">0</output>
+      <div class="pool-controls">
+        <button type="button" class="step" data-adjust="threat" data-delta="-1" aria-label="Spend one Threat">−</button>
+        <button type="button" class="step" data-adjust="threat" data-delta="1" aria-label="Add one Threat">+</button>
+      </div>
+    </div>
+
+    <button type="button" id="end-scene" class="ghost">End scene</button>
+  </div>
+</header>
+
+<main>
+  <!-- ---------- task setup ---------- -->
+  <section class="panel setup" aria-labelledby="setup-h">
+    <h2 id="setup-h" class="panel-title">Task</h2>
+
+    <div class="tn-block">
+      <div class="stat">
+        <label for="attribute" id="lbl-stat-a">Attribute</label>
+        <input type="number" id="attribute" min="1" max="12" value="9" inputmode="numeric">
+      </div>
+      <span class="plus" aria-hidden="true">+</span>
+      <div class="stat">
+        <label for="department" id="lbl-stat-b">Department</label>
+        <input type="number" id="department" min="0" max="5" value="3" inputmode="numeric">
+      </div>
+      <div class="tn-readout">
+        <span class="tn-label">Target number</span>
+        <output id="target-number">12</output>
+      </div>
+    </div>
+
+    <div class="row">
+      <label class="switch">
+        <input type="checkbox" id="focus">
+        <span class="switch-face"></span>
+        <span class="switch-text"><span id="lbl-focus">Applicable focus</span>
+          <em id="lbl-focus-hint">rolls at or under Department score twice</em>
+        </span>
+      </label>
+    </div>
+
+    <fieldset class="row">
+      <legend>Difficulty</legend>
+      <div class="segmented" id="difficulty" role="radiogroup" aria-label="Difficulty"></div>
+    </fieldset>
+
+    <fieldset class="row">
+      <legend>Complication range</legend>
+      <div class="segmented" id="comp-range" role="radiogroup" aria-label="Complication range"></div>
+      <p class="hint" id="comp-hint">Complications on 20</p>
+    </fieldset>
+
+    <fieldset class="row">
+      <legend>Dice pool</legend>
+      <div class="dice-buy" id="dice-buy" role="radiogroup" aria-label="Bonus dice purchased"></div>
+      <p class="hint" id="pool-hint"></p>
+    </fieldset>
+  </section>
+
+  <!-- ---------- odds readout: the signature ---------- -->
+  <section class="panel odds" aria-labelledby="odds-h">
+    <h2 id="odds-h" class="panel-title">Odds</h2>
+
+    <div class="headline">
+      <output id="odds-pct">—</output>
+      <span class="headline-label">chance to succeed</span>
+    </div>
+
+    <div class="band" id="band" role="img" aria-describedby="band-legend">
+      <div class="seg seg-clean" id="seg-clean"></div>
+      <div class="seg seg-cost"  id="seg-cost"></div>
+      <div class="seg seg-fail"  id="seg-fail"></div>
+    </div>
+
+    <dl class="legend" id="band-legend">
+      <div><dt><i class="key key-clean"></i>Clean success</dt><dd id="v-clean">—</dd></div>
+      <div><dt><i class="key key-cost"></i>Success at cost</dt><dd id="v-cost">—</dd></div>
+      <div><dt><i class="key key-fail"></i>Failure</dt><dd id="v-fail">—</dd></div>
+    </dl>
+
+    <div class="ledger">
+      <div class="ledger-row">
+        <span>Dice cost</span>
+        <output id="v-cost-mom">0 Momentum</output>
+      </div>
+      <div class="ledger-row">
+        <span id="lbl-gain">Momentum returned, on average</span>
+        <output id="v-gain">—</output>
+      </div>
+      <div class="ledger-row" id="marginal-row" hidden>
+        <span id="marginal-label">Next die buys</span>
+        <output id="v-marginal">—</output>
+      </div>
+    </div>
+
+    <p class="warning" id="impossible" hidden></p>
+
+    <button type="button" id="roll" class="roll">Roll <span class="pool-count" id="roll-count">2</span>d20</button>
+  </section>
+
+  <!-- ---------- result ---------- -->
+  <section class="panel result" aria-labelledby="result-h" id="result-panel">
+    <h2 id="result-h" class="panel-title">Result</h2>
+    <div class="empty" id="result-empty">No roll yet. Set the task and roll.</div>
+
+    <div id="result-body" hidden>
+      <div class="dice" id="dice" aria-live="polite"></div>
+      <p class="verdict" id="verdict"></p>
+      <div class="result-actions">
+        <button type="button" id="bank" class="ghost" hidden>Bank <span id="bank-n">0</span> <span id="bank-label">Momentum</span></button>
+        <button type="button" id="take-threat" class="ghost" hidden>Add 1 Threat</button>
+      </div>
+    </div>
+
+    <ol class="history" id="history" aria-label="Recent rolls"></ol>
+  </section>
+</main>
+
+<footer class="colophon">
+  <p>Everything here runs in your browser. Nothing is uploaded and no data leaves this device.</p>
+  <p>Implements the 2d20 task resolution procedure only. Ships with no game text, no setting material, and no publisher's content.</p>
+</footer>
+
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
